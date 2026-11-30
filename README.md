@@ -140,8 +140,9 @@ Use it to compare options. For a number you will sign a contract on, hire an aco
 
 ## Deploy
 
-`npm run build` produces a static `dist/` that works under any path. The live copy is served by
-GitHub Pages from the `gh-pages` branch.
+`npm run build` produces a static `dist/` that works under any path. Every push to
+`main` runs the tests and, if they pass, publishes to GitHub Pages
+([workflow](.github/workflows/deploy.yml)).
 
 ## Author
 
