@@ -1,0 +1,31 @@
+{
+  "name": "roomtone",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.4",
+    "vitest": "^5.0.4"
+  },
+  "description": "Draw a room, watch sound move through it, hear it, and find where a few acoustic panels help most.",
+  "author": "Sai Teja Batta",
+  "homepage": "https://saitejabatta.github.io/roomtone/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saitejabatta/roomtone.git"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
